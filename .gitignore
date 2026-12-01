@@ -52,3 +52,7 @@ lib/firebase_options.dart
 *.jks
 *.keystore
 android/key.properties
+
+**/key.properties
+*.jks
+*.keystore
